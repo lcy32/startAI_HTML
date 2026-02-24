@@ -1,14 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix - Your Ultimate Movie Guide</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>MovieFlix</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">TV Shows</a>
+            <a href="#">My List</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" placeholder="Search for movies, TV shows...">
+            <button>Search</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Discover Your Next Favorite Movie</h2>
+            <p>Get personalized recommendations and explore a vast library of movies and TV shows.</p>
+        </section>
+
+        <section class="movie-grid" id="movie-grid">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 MovieFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
